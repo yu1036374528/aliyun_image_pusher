@@ -1,5 +1,3 @@
 mysql:8.0
 rustdesk/rustdesk-server:1.1.10
-rustdesk/rustdesk-server:1.1.12
-rustdesk/rustdesk-server:1.2.0
-rustdesk/rustdesk-server:1.3.0
+rustdesk/rustdesk-server:latest
