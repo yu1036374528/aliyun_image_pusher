@@ -1,3 +1,4 @@
-openmetadata/db:2.1.1
-openmetadata/server:2.1.1
-openmetadata/ingestion:2.1.1
+# 官方镜像会自动转为 library_mysql:8.0
+mysql:8.0
+# 自动转为 apache_doris:fe-2.1.11
+apache/doris:fe-2.1.11
