@@ -1,2 +1,4 @@
 rustdesk/rustdesk-server
 rustdesk/rustdesk-server:1.1.16
+crossdesk/crossdesk-server:v1.1.49
+coturn/coturn:4.17.2-r0-debian
